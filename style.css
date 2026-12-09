@@ -1,0 +1,195 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html, body {
+    height: 100%;
+    width: 100%;
+}
+#parent{
+    height:100%;
+    width:100%;
+    /* background-image:url("https://img.magnific.com/free-photo/office-cityscape-builidings-contemporary-interior-room-modern-concept_53876-14120.jpg?semt=ais_hybrid&w=740&q=80") ;*/
+    background-image: url("https://png.pngtree.com/background/20230416/original/pngtree-website-technology-line-dark-background-picture-image_2443641.jpg");
+    background-repeat: no-repeat; 
+    background-size: cover;
+ }
+nav{
+    height:70px;
+    width:100%;
+    padding:0 24px;
+    display:flex;
+    justify-content:space-between;
+    align-items: center; 
+    /* background-color:white;  */
+    color:white;
+}
+nav #icon{
+    height:40px;
+    /* width:50%; */
+    /* object-fit:contain; */
+    display: flex;
+    align-items: center;
+    gap:8px;
+}
+nav #image{
+    height:100%;
+    width:auto;
+    align-items:center;
+}
+nav #image img{
+    height:100%;
+    width:auto;
+    object-fit: contain;
+
+}
+nav #text{
+    font-size:20px;
+    font-weight:600;
+}
+#links{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+a{
+    text-decoration: None;
+    color:white;
+    font-size:20px;
+    font-weight:600;
+    margin:12px;
+}
+#links a:hover{
+    color:red;
+}
+#links button{
+    border:2px solid black;
+    padding:12px;
+    border-radius:20px;
+    width:100px;
+}
+#links button:hover{
+    background-color: yellowgreen;
+}
+#part3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:18px;
+}
+#part3 button{
+    /* display:flex;
+    align-items: center;
+    justify-content: center; */
+    padding:12px;
+    border-radius:20px;
+    font-weight: 700;
+    /* margin:12px; */
+}
+#search button{
+    border-radius:50%;
+}
+#contact button{
+    background-color: yellowgreen;
+    height:50px;
+    width:120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#part3 button:hover{
+    background-color: darkgreen;
+}
+main{
+    height:80%;
+    color:white;
+    display:flex;
+    align-items:center;
+    margin-left:24px;
+}
+#tp{
+    font-weight: 900;
+    font-size: 50px;
+    color:#F59E0B;
+}
+#tp h1:hover{
+    transform: translateY(-6px);
+    color:  gold;
+}
+#footer{
+    height:10%;
+    /* background-color: red; */
+    display:flex;
+    align-items:center;
+    margin:0px 24px;
+    justify-content: space-between;
+    /* justify-content: center; */
+}
+#copyright{
+    display: flex;
+    align-items: center;
+    gap:8px;
+}
+#copright i{
+    color: pink;
+}
+#copyright #text{
+    color:white;
+}
+#connection a{
+    text-decoration: none;
+}
+#img i{
+    color:white;
+}
+/* #connection a{
+    color:black;
+}
+#connection a i{
+    font-size:30px;
+    color:white;
+    margin:12px;
+}
+#connection i:hover{
+    color:pink;
+    transform: translateY(-6px);
+    transition:all 0.5s ease;
+}
+#connection a:hover{
+    color:pink;
+} */
+ #connection {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#connection a {
+    margin: 0;
+    color: white;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#connection a i {
+    font-size: 30px;
+    color: white;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+#otherlinks a {
+    display: inline-block;
+    color: crimson;
+    transition: all 0.5s ease;
+}
+
+#otherlinks a:hover{
+    color: pink;
+    transform: translateY(-6px);
+}
+#connection a:hover i{
+    color:lightcoral;
+    transform:translateY(-6px);
+}
